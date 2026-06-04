@@ -1,0 +1,8 @@
+app = "homework-1mmm"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  # Agar tokenni environment orqali o'rnatmoqchi bo'lsangiz, fly secrets set TOKEN=... orqali qo'shing.
+  # TOKEN = "8723355758:AAGUTMi_bjKXJaujJlOJgTfNxQftvBv6MHI"
